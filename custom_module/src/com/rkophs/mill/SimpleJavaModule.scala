@@ -26,7 +26,7 @@ class SimpleJavaModule(val scriptConfig: PrecompiledModule.Config)
         .toSeq
 
     moduleSegments.last.value match {
-      case "foo" => sibling("bar")
+      case "bar" => sibling("foo")
       case _ => Seq.empty
     }
   }
